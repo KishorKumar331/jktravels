@@ -1,0 +1,239 @@
+[
+  {
+    "category": "India",
+    "destinations": [
+      {
+        "name": "Ladakh",
+        "description": "The Land of High Passes and Sapphire Lakes.",
+        "image": "https://images.unsplash.com/photo-1623996085640-8075fd4f9f74?q=80&w=722&auto=format&fit=crop",
+        "packages": [
+          {
+            "packageId": "LAD-LUX-01",
+            "packageName": "The Grand Ladakh Glamping Experience",
+            "price": "$2,200",
+            "duration": "7 Days / 6 Nights",
+            "stay": "Luxury Heated Tents & Boutique Hotels",
+            "rating": 4.8,
+            "transfers": "Private Toyota Crysta / Innova",
+            "headerimg": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?q=80&w=1200&auto=format&fit=crop"
+          },
+          {
+            "packageId": "LAD-ADV-02",
+            "packageName": "Zanskar Valley & Hidden Monasteries",
+            "price": "$1,950",
+            "duration": "8 Days / 7 Nights",
+            "stay": "Eco-Lodges & Homestays",
+            "rating": 5.0,
+            "transfers": "Premium Executive Crossover",
+            "headerimg": "https://images.unsplash.com/photo-1614092239160-5813476878b1?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Kashmir",
+        "description": "The Switzerland of Asia - Heaven on Earth.",
+        "image": "https://images.unsplash.com/photo-1598305072043-431835698b6d",
+        "packages": [
+          {
+            "packageId": "KAS-ROM-01",
+            "packageName": "Paradise Found: Luxury Honeymoon",
+            "price": "$2,100",
+            "duration": "6 Days / 5 Nights",
+            "stay": "Luxury Houseboat & 5-Star Resorts",
+            "rating": 4.9,
+            "transfers": "Private Sunroof 4x4 SUV",
+            "headerimg": "https://images.unsplash.com/photo-1598305072043-431835698b6d?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Rajasthan",
+        "description": "Royal Legacy - Palaces and Desert Nights.",
+        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41",
+        "packages": [
+          {
+            "packageId": "RAJ-ROY-01",
+            "packageName": "Imperial Rajasthan: Jaipur to Udaipur",
+            "price": "$3,500",
+            "duration": "8 Days / 7 Nights",
+            "stay": "Palace Hotels (Rambagh / Taj Lake Palace)",
+            "rating": 4.8,
+            "transfers": "Luxury Chauffeur Driven Sedan",
+            "headerimg": "https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Goa",
+        "description": "More than just beaches - Latin Quarters and Jungles.",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+        "packages": [
+          {
+            "packageId": "GOA-YCT-04",
+            "packageName": "The High Life: Yacht & Private Villas",
+            "price": "$4,500",
+            "duration": "6 Days / 5 Nights",
+            "stay": "Private Luxury Villa with Chef",
+            "rating": 4.8,
+            "transfers": "Private Sunroof 4x4 SUV",
+            "headerimg": "https://images.unsplash.com/photo-1647414842948-4389f9e1e127?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Kerala",
+        "description": "God's Own Country - Ayurvedic Healing and Backwaters.",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+        "packages": [
+          {
+            "packageId": "KER-WAT-02",
+            "packageName": "Vembanad Lake Private Houseboat",
+            "price": "$1,900",
+            "duration": "6 Days / 5 Nights",
+            "stay": "Private Ultra-Luxury Houseboat",
+            "rating": 4.9,
+            "transfers": "Private Sunroof 4x4 SUV",
+            "headerimg": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Andaman Islands",
+        "description": "Blue waters and colonial history.",
+        "image": "https://images.unsplash.com/photo-1589135303623-64478f72f72e?q=80&w=1200",
+        "packages": [
+          {
+            "packageId": "AND-SCU-01",
+            "packageName": "Havelock Scuba & Deep Sea Action",
+            "price": "$2,200",
+            "duration": "7 Days / 6 Nights",
+            "stay": "Taj Exotica Swaraj Dweep",
+            "rating": 5.0,
+            "transfers": "Private Sunroof 4x4 SUV",
+            "headerimg": "https://images.unsplash.com/photo-1524413840003-058cb89710c2?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": "Sikkim",
+        "description": "The Gateway to Kanchenjunga.",
+        "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa",
+        "packages": [
+          {
+            "packageId": "SIK-NOR-01",
+            "packageName": "Frozen Lakes of North Sikkim",
+            "price": "$1,850",
+            "duration": "7 Days / 6 Nights",
+            "stay": "Premium Guesthouses & Hotels",
+            "rating": 4.9,
+            "transfers": "Premium Executive Crossover",
+            "headerimg": "https://images.unsplash.com/photo-1544735716-392fe2489ffa"
+          }
+        ]
+      },
+      {
+        "name": "Madhya Pradesh",
+        "description": "Tiger Capital and Ancient Heritage.",
+        "image": "https://plus.unsplash.com/premium_photo-1661930618375-aafabc2bf3e7?q=80&w=1099&auto=format&fit=crop",
+        "packages": [
+          {
+            "packageId": "MP-WLD-01",
+            "packageName": "The Ultimate Tiger Triangle",
+            "price": "$3,200",
+            "duration": "10 Days / 9 Nights",
+            "stay": "Taj Safari Lodges",
+            "rating": 4.8,
+            "transfers": "Private Toyota Crysta / Innova",
+            "headerimg": "https://images.unsplash.com/photo-1524413840003-058cb89710c2?q=80&w=1200&auto=format&fit=crop"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "International",
+    "destinations": [
+      {
+        "name": "Maldives",
+        "description": "The Ultimate Tropical Paradise - Overwater Villas and Azure Lagoons.",
+        "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200",
+        "packages": [
+          {
+            "packageId": "MAL-OVW-01",
+            "packageName": "Private Island Retreat: Soneva Jani",
+            "price": "$8,500",
+            "duration": "5 Days / 4 Nights",
+            "stay": "One-Bedroom Water Retreat with Slide",
+            "rating": 5.0,
+            "transfers": "Private Seaplane",
+            "headerimg": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200"
+          },
+          {
+            "packageId": "MAL-COR-02",
+            "packageName": "Deep Sea Diving & Wellness Exploration",
+            "price": "$4,200",
+            "duration": "7 Days / 6 Nights",
+            "stay": "Beachfront Pool Villa",
+            "rating": 4.9,
+            "transfers": "Luxury Speedboat",
+            "headerimg": "https://images.unsplash.com/photo-1506929193675-9e3d05cd7543?q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "name": "Dubai",
+        "description": "The City of Gold - Skyscrapers, Deserts, and High-End Luxury.",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea4 joint=crop&w=1200&q=80",
+        "packages": [
+          {
+            "packageId": "DUB-SKY-01",
+            "packageName": "Burj Al Arab: The Royal Experience",
+            "price": "$6,800",
+            "duration": "4 Days / 3 Nights",
+            "stay": "Royal Suite with Butler Service",
+            "rating": 5.0,
+            "transfers": "Rolls-Royce Phantom Phantom",
+            "headerimg": "https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1200"
+          },
+          {
+            "packageId": "DUB-DSR-02",
+            "packageName": "Platinum Desert Safari & Bedouin Camp",
+            "price": "$2,100",
+            "duration": "5 Days / 4 Nights",
+            "stay": "Al Maha, a Luxury Collection Desert Resort",
+            "rating": 4.8,
+            "transfers": "Range Rover 4x4",
+            "headerimg": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "name": "Switzerland",
+        "description": "The Peaks of Perfection - Alpine Glaciers and Luxury Watches.",
+        "image": "https://images.unsplash.com/photo-1531366930472-3580044384b6?q=80&w=1200",
+        "packages": [
+          {
+            "packageId": "SWI-GLA-01",
+            "packageName": "Glacier Express: The Slowest Express Train",
+            "price": "$5,500",
+            "duration": "6 Days / 5 Nights",
+            "stay": "Excellence Class & 5-Star Alpine Lodges",
+            "rating": 5.0,
+            "transfers": "Private First Class Rail & Sedan",
+            "headerimg": "https://images.unsplash.com/photo-1531366930472-3580044384b6?q=80&w=1200"
+          },
+          {
+            "packageId": "SWI-LAK-02",
+            "packageName": "Lake Lucerne: Crystal Waters & Mount Pilatus",
+            "price": "$3,800",
+            "duration": "5 Days / 4 Nights",
+            "stay": "B\u00fcrgenstock Resort Lake Lucerne",
+            "rating": 4.9,
+            "transfers": "Private Catamaran & Mercedes S-Class",
+            "headerimg": "https://images.unsplash.com/photo-1527668752968-14dc70a27c95?q=80&w=1200"
+          }
+        ]
+      }
+    ]
+  }
+]
