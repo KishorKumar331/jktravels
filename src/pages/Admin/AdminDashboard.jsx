@@ -22,8 +22,8 @@ const AdminDashboard = () => {
     try {
       const data = await packageService.getDestinations();
       setDestinations(data);
-    } catch (err) {
-      console.error('Failed to load destinations:', err);
+    } catch {
+      console.error('Failed to load destinations');
     }
   };
 
@@ -33,7 +33,7 @@ const AdminDashboard = () => {
     try {
       const data = await packageService.getAllPackagesForDestination(dest);
       setPackages(Array.isArray(data) ? data : []);
-    } catch (err) {
+    } catch {
       setError(`Notice: Could not fetch from API for ${dest}. You can still create new packages.`);
       setPackages([]);
     } finally {
@@ -52,7 +52,7 @@ const AdminDashboard = () => {
         await packageService.deletePackage(selectedDest, slug);
         alert('Package deleted successfully');
         fetchPackages(selectedDest);
-      } catch (err) {
+      } catch {
         alert('Failed to delete package');
       }
     }

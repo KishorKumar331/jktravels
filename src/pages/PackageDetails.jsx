@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import './PackageDetails.css';
 import { packageService } from '../services/api';
 
 const PackageDetails = () => {
   const { id } = useParams(); // This is the slug
-  const navigate = useNavigate();
   const [currentPkg, setCurrentPkg] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -28,8 +27,8 @@ const PackageDetails = () => {
       try {
         const data = await packageService.getPackageDetails(id);
         setCurrentPkg(data);
-      } catch (err) {
-        setError('Package details not found.');
+      } catch {
+        setError('Failed to load packages for this destination.');
       } finally {
         setLoading(false);
       }

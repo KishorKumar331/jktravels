@@ -32,6 +32,7 @@ const PackageEditor = () => {
     if (localStorage.getItem('adminAuth') !== 'true') {
       navigate('/admin');
     }
+    fetchDestinations();
     if (isEdit) {
       loadPackage();
     }
@@ -47,7 +48,7 @@ const PackageEditor = () => {
         exclusionlist: Array.isArray(data.exclusionlist) ? data.exclusionlist.join('\n') : data.exclusionlist || '',
         itinerary: data.itinerary || []
       });
-    } catch (err) {
+    } catch {
       alert('Failed to load package details');
     } finally {
       setLoading(false);
@@ -57,6 +58,15 @@ const PackageEditor = () => {
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
+  };
+
+  const fetchDestinations = async () => {
+    try {
+      const data = await packageService.getDestinations();
+      setDestinations(data);
+    } catch {
+      console.error('Failed to load destinations');
+    }
   };
 
   const addItemToItinerary = () => {
@@ -109,7 +119,7 @@ const PackageEditor = () => {
       alert(`Package ${isEdit ? 'updated' : 'created'} successfully!`);
       navigate('/admin/dashboard');
     } catch (err) {
-      alert('Error saving package: ' + err.message);
+      alert('Error saving package: ' + (err.message || 'Unknown error'));
     } finally {
       setLoading(false);
     }

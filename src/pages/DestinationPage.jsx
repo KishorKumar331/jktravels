@@ -19,7 +19,7 @@ const DestinationPage = () => {
       try {
         const data = await packageService.getDestinationSummaries(name);
         setPackages(data);
-      } catch (err) {
+      } catch {
         setError('Failed to load packages for this destination.');
       } finally {
         setLoading(false);
