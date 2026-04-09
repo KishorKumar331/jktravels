@@ -20,23 +20,24 @@ const normalizeKeys = (obj) => {
 export const packageService = {
   // Public S3 Fetches
   async getDestinations() {
-    const url = `${S3_BASE_URL}/packages/destinations.json`;
-    const response = await fetch(url);
+    const url = `${S3_BASE_URL}/packages/destinations.json?t=${new Date().getTime()}`;
+    const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw new Error('Failed to fetch destinations');
     const data = await response.json();
+    console.log(data)
     return data; // Simple list of strings
   },
   async getDestinationSummaries(destination) {
-    const url = `${S3_BASE_URL}/packages/${destination.toLowerCase()}.min.json`;
-    const response = await fetch(url);
+    const url = `${S3_BASE_URL}/packages/${destination.toLowerCase()}.min.json?t=${new Date().getTime()}`;
+    const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Failed to fetch summaries for ${destination}`);
     const data = await response.json();
     return normalizeKeys(data);
   },
 
   async getPackageDetails(slug) {
-    const url = `${S3_BASE_URL}/packages-collection/${slug.toLowerCase()}.json`;
-    const response = await fetch(url);
+    const url = `${S3_BASE_URL}/packages-collection/${slug.toLowerCase()}.json?t=${new Date().getTime()}`;
+    const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Failed to fetch package: ${slug}`);
     const data = await response.json();
     return normalizeKeys(data);
@@ -60,12 +61,12 @@ export const packageService = {
   },
 
   async savePackage(pkg, isUpdate = false) {
-    const url = isUpdate 
+    const url = isUpdate
       ? `${API_BASE_URL}/packages/${pkg.destination}/${pkg.slug}`
       : `${API_BASE_URL}/packages`;
-    
+
     const method = isUpdate ? 'PUT' : 'POST';
-    
+
     const response = await fetch(url, {
       method,
       headers: { 'Content-Type': 'application/json' },
