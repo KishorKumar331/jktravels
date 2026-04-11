@@ -28,7 +28,7 @@ const Features = () => {
   return (
     <section className="features section" id="about">
       <div className="container">
-        <h2 className="section-title">Why Choose <span className="gradient-text">VistaVoyage</span></h2>
+        <h2 className="section-title">Why Choose <span className="gradient-text">Holidays Solution</span></h2>
         <div className="features-grid">
           {features.map((feature, index) => (
             <div className="feature-card glass" key={index}>

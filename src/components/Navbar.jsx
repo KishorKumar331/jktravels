@@ -17,7 +17,7 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'scrolled glass' : ''}`}>
       <div className="container nav-content">
         <Link to="/" className="logo">
-          VistaVoyage<span className="dot">.</span>
+          <img src="https://plans.infinitepackages.com/jk/supportimgcollection/logohs.png" alt="hs Travels Logo" style={{ height: '70px', width: 'auto' }} />
         </Link>
         <ul className="nav-links">
           <li><Link to="/">Home</Link></li>

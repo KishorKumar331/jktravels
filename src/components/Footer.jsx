@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container footer-content">
         <div className="footer-brand">
           <div className="logo footer-logo">
-            VistaVoyage<span className="dot">.</span>
+            Holidays Solution<span className="dot">.</span>
           </div>
           <p className="footer-desc">
             Your journey begins here. We specialize in creating 
@@ -41,7 +41,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; 2026 VistaVoyage. All rights reserved.</p>
+        <p>&copy; 2026 Holidays Solution. All rights reserved.</p>
       </div>
     </footer>
   );
